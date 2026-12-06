@@ -208,7 +208,7 @@ export const ScenarioConfig: React.FC<ScenarioConfigProps> = ({ onSimulationCrea
   return (
     <div className="card" style={{ maxWidth: 1000, margin: '0 auto' }}>
       <div className="card-header" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-        <span>⚙️ Dynamic Scenario & Zone Designer</span>
+        <span>Dynamic Scenario & Zone Designer</span>
         <div style={{ display: 'flex', gap: '0.5rem' }}>
           <button
             type="button"
@@ -216,7 +216,7 @@ export const ScenarioConfig: React.FC<ScenarioConfigProps> = ({ onSimulationCrea
             style={{ fontSize: '0.85rem', padding: '4px 12px' }}
             onClick={() => setMode('custom')}
           >
-            🎨 Custom Zone Designer ({customZones.length} Zones)
+            Custom Zone Designer ({customZones.length} Zones)
           </button>
           <button
             type="button"
@@ -224,7 +224,7 @@ export const ScenarioConfig: React.FC<ScenarioConfigProps> = ({ onSimulationCrea
             style={{ fontSize: '0.85rem', padding: '4px 12px' }}
             onClick={() => setMode('generator')}
           >
-            🎲 Dynamic Generator
+            Dynamic Generator
           </button>
         </div>
       </div>
@@ -232,10 +232,10 @@ export const ScenarioConfig: React.FC<ScenarioConfigProps> = ({ onSimulationCrea
       {/* Quick Presets */}
       <div style={{ display: 'flex', gap: '0.5rem', marginBottom: '1.25rem', alignItems: 'center', flexWrap: 'wrap' }}>
         <span style={{ fontSize: '0.85rem', fontWeight: 600, color: '#94a3b8' }}>Presets:</span>
-        <button type="button" className="btn btn-secondary" style={{ fontSize: '0.8rem', padding: '4px 10px' }} onClick={() => handlePreset('earthquake')}>🌋 Earthquake (4 Zones, High Damage)</button>
-        <button type="button" className="btn btn-secondary" style={{ fontSize: '0.8rem', padding: '4px 10px' }} onClick={() => handlePreset('flood')}>🌊 Flood (3 Large Zones)</button>
-        <button type="button" className="btn btn-secondary" style={{ fontSize: '0.8rem', padding: '4px 10px' }} onClick={() => handlePreset('cyclone')}>🌀 Cyclone (5 Dynamic Zones)</button>
-        <button type="button" className="btn btn-secondary" style={{ fontSize: '0.8rem', padding: '4px 10px' }} onClick={() => handlePreset('single_super_hazard')}>💥 Super Hazard (1 Massive Zone)</button>
+        <button type="button" className="btn btn-secondary" style={{ fontSize: '0.8rem', padding: '4px 10px' }} onClick={() => handlePreset('earthquake')}>Earthquake (4 Zones, High Damage)</button>
+        <button type="button" className="btn btn-secondary" style={{ fontSize: '0.8rem', padding: '4px 10px' }} onClick={() => handlePreset('flood')}>Flood (3 Large Zones)</button>
+        <button type="button" className="btn btn-secondary" style={{ fontSize: '0.8rem', padding: '4px 10px' }} onClick={() => handlePreset('cyclone')}>Cyclone (5 Dynamic Zones)</button>
+        <button type="button" className="btn btn-secondary" style={{ fontSize: '0.8rem', padding: '4px 10px' }} onClick={() => handlePreset('single_super_hazard')}>Super Hazard (1 Massive Zone)</button>
       </div>
 
       <form onSubmit={handleSubmit}>
@@ -251,13 +251,13 @@ export const ScenarioConfig: React.FC<ScenarioConfigProps> = ({ onSimulationCrea
               </div>
               <div style={{ display: 'flex', gap: '0.5rem' }}>
                 <button type="button" className="btn btn-secondary" style={{ fontSize: '0.8rem' }} onClick={handleRandomizeSizes}>
-                  🎲 Randomize Sizes
+                  Randomize Sizes
                 </button>
                 <button type="button" className="btn btn-secondary" style={{ fontSize: '0.8rem' }} onClick={handleRandomizeAll}>
-                  🎲 Randomize All
+                  Randomize All
                 </button>
                 <button type="button" className="btn btn-primary" style={{ fontSize: '0.8rem' }} onClick={handleAddZone}>
-                  ➕ Add Zone
+                  Add Zone
                 </button>
               </div>
             </div>
@@ -373,7 +373,7 @@ export const ScenarioConfig: React.FC<ScenarioConfigProps> = ({ onSimulationCrea
                         disabled={customZones.length <= 1}
                         style={{ background: '#dc2626', color: '#fff', border: 'none', borderRadius: 4, padding: '3px 8px', fontSize: '0.75rem', cursor: customZones.length <= 1 ? 'not-allowed' : 'pointer' }}
                       >
-                        🗑️ Delete Zone
+                        Delete Zone
                       </button>
                     </div>
 
@@ -536,7 +536,7 @@ export const ScenarioConfig: React.FC<ScenarioConfigProps> = ({ onSimulationCrea
         <div style={{ background: '#0b1329', padding: '1rem', borderRadius: 8, border: '1px solid #1e293b', marginBottom: '1.5rem' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
             <div>
-              <h4 style={{ color: '#38bdf8', margin: 0 }}>🌊 Dynamic Zone Size Changes During Simulation</h4>
+              <h4 style={{ color: '#38bdf8', margin: 0 }}>Dynamic Zone Size Changes During Simulation</h4>
               <p style={{ margin: '4px 0 0', fontSize: '0.8rem', color: '#94a3b8' }}>
                 Disaster zones expand or contract dynamically over time as the situation develops.
               </p>
@@ -740,7 +740,7 @@ export const ScenarioConfig: React.FC<ScenarioConfigProps> = ({ onSimulationCrea
 
           <div style={{ flex: 1.2, display: 'flex', alignItems: 'flex-end' }}>
             <button type="submit" className="btn btn-primary" style={{ width: '100%', height: 40, marginTop: 24, fontSize: '0.95rem', fontWeight: 600 }}>
-              🚀 Launch Dynamic Scenario ({mode === 'custom' ? `${customZones.length} Zones` : `${env.num_zones} Zones`})
+              Launch Dynamic Scenario ({mode === 'custom' ? `${customZones.length} Zones` : `${env.num_zones} Zones`})
             </button>
           </div>
         </div>

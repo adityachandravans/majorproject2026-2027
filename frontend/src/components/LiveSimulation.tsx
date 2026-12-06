@@ -168,10 +168,10 @@ export const LiveSimulation: React.FC<LiveSimulationProps> = ({ initialSimId, in
         </div>
 
         <div style={{ display: 'flex', gap: '0.5rem' }}>
-          <button className="btn btn-primary" onClick={handleStart} disabled={frame?.status === 'running'}>▶ Start</button>
-          <button className="btn btn-warning" onClick={handlePause} disabled={frame?.status !== 'running'}>⏸ Pause</button>
-          <button className="btn btn-secondary" onClick={handleStep}>⏭ Step</button>
-          <button className="btn btn-secondary" onClick={handleReset}>🔄 Reset</button>
+          <button className="btn btn-primary" onClick={handleStart} disabled={frame?.status === 'running'}>Start</button>
+          <button className="btn btn-warning" onClick={handlePause} disabled={frame?.status !== 'running'}>Pause</button>
+          <button className="btn btn-secondary" onClick={handleStep}>Step</button>
+          <button className="btn btn-secondary" onClick={handleReset}>Reset</button>
         </div>
 
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
@@ -214,7 +214,7 @@ export const LiveSimulation: React.FC<LiveSimulationProps> = ({ initialSimId, in
           {/* Disaster Zones Status */}
           <div className="card">
             <div className="card-header">
-              <span>📍 Disaster Zones Status ({frame?.zones?.length || 0} Zones)</span>
+              <span>Disaster Zones Status ({frame?.zones?.length || 0} Zones)</span>
             </div>
             <div style={{ maxHeight: 220, overflowY: 'auto' }}>
               <table className="data-table">
@@ -269,7 +269,7 @@ export const LiveSimulation: React.FC<LiveSimulationProps> = ({ initialSimId, in
                           </td>
                           <td>
                             <span style={{ fontSize: '0.75rem', color: z.accessibility ? '#34d399' : '#f87171' }}>
-                              {z.accessibility ? '✓ Open' : '⚠ Rubble'}
+                              {z.accessibility ? '✓ Open' : 'Rubble'}
                             </span>
                           </td>
                         </tr>
@@ -283,7 +283,7 @@ export const LiveSimulation: React.FC<LiveSimulationProps> = ({ initialSimId, in
           {/* Agent Status */}
           <div className="card">
             <div className="card-header">
-              <span>🤖 Agent Status & Resources</span>
+              <span>Agent Status & Resources</span>
               <span style={{ fontSize: '0.85rem', color: '#94a3b8' }}>{frame ? Object.keys(frame.agents).length : 0} Active Agents</span>
             </div>
 
@@ -321,9 +321,9 @@ export const LiveSimulation: React.FC<LiveSimulationProps> = ({ initialSimId, in
                         </td>
                         <td>({aData.pos[0]}, {aData.pos[1]})</td>
                         <td>
-                          {aData.has_ambulance && '🚑 Ambulance '}
-                          {aData.has_rescue_team && '🛠️ Rescue Team '}
-                          {aData.supply_payload > 0 && `📦 Payload: ${aData.supply_payload} `}
+                          {aData.has_ambulance && 'Ambulance '}
+                          {aData.has_rescue_team && 'Rescue Team '}
+                          {aData.supply_payload > 0 && `Payload: ${aData.supply_payload} `}
                           {!aData.has_ambulance && !aData.has_rescue_team && aData.supply_payload === 0 && 'Idle / Searching'}
                         </td>
                         <td>{aData.target_zone >= 0 ? `Zone ${aData.target_zone}` : 'None'}</td>
@@ -339,7 +339,7 @@ export const LiveSimulation: React.FC<LiveSimulationProps> = ({ initialSimId, in
       {/* 3. Live Charts */}
       <div className="card" style={{ marginTop: '1.5rem' }}>
         <div className="card-header">
-          <span>📈 Real-Time Performance Metrics</span>
+          <span>Real-Time Performance Metrics</span>
         </div>
 
         <div style={{ height: 260, width: '100%' }}>

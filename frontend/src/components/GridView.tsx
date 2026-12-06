@@ -207,9 +207,6 @@ export const GridView: React.FC<GridViewProps> = ({ frame, title = 'Disaster Res
               </text>
 
               {/* Status / Payload Badge */}
-              {aData.has_ambulance && <text x={ax + 10} y={ay - 10} fontSize={10}>🚑</text>}
-              {aData.has_rescue_team && <text x={ax + 10} y={ay - 10} fontSize={10}>🛠️</text>}
-              {aData.supply_payload > 0 && <text x={ax + 10} y={ay - 10} fontSize={10}>📦</text>}
             </g>
           );
         })}
@@ -217,11 +214,11 @@ export const GridView: React.FC<GridViewProps> = ({ frame, title = 'Disaster Res
 
       {/* Map Legend */}
       <div style={{ display: 'flex', gap: '1.5rem', marginTop: '0.75rem', fontSize: '0.8rem', color: '#94a3b8' }}>
-        <span>🔴 <strong style={{ color: '#ef4444' }}>Medical (M)</strong></span>
-        <span>🟡 <strong style={{ color: '#f59e0b' }}>Rescue (R)</strong></span>
-        <span>🟢 <strong style={{ color: '#10b981' }}>Logistics (L)</strong></span>
-        <span>🟦 <strong>Depot</strong></span>
-        <span>⚠️ <strong>Dashed = Inaccessible Zone</strong></span>
+        <span><span aria-hidden="true" style={{ display: 'inline-block', width: 9, height: 9, borderRadius: '50%', background: '#ef4444', marginRight: 4 }} /> <strong style={{ color: '#ef4444' }}>Medical (M)</strong></span>
+        <span><span aria-hidden="true" style={{ display: 'inline-block', width: 9, height: 9, borderRadius: '50%', background: '#f59e0b', marginRight: 4 }} /> <strong style={{ color: '#f59e0b' }}>Rescue (R)</strong></span>
+        <span><span aria-hidden="true" style={{ display: 'inline-block', width: 9, height: 9, borderRadius: '50%', background: '#10b981', marginRight: 4 }} /> <strong style={{ color: '#10b981' }}>Logistics (L)</strong></span>
+        <span><span aria-hidden="true" style={{ display: 'inline-block', width: 9, height: 9, background: '#3b82f6', marginRight: 4 }} /> <strong>Depot</strong></span>
+        <span><strong>Dashed = Inaccessible Zone</strong></span>
       </div>
     </div>
   );

@@ -57,7 +57,7 @@ export const ComparePolicies: React.FC = () => {
         </div>
 
         <button className="btn btn-primary" onClick={handleRunComparison} disabled={loading}>
-          {loading ? '⏳ Running Benchmark...' : '⚔️ Run MARL vs Baseline Comparison'}
+          {loading ? 'Running Benchmark...' : 'Run MARL vs Baseline Comparison'}
         </button>
       </div>
 
@@ -72,11 +72,11 @@ export const ComparePolicies: React.FC = () => {
           {/* Side-by-Side Grid Maps */}
           <div className="grid-layout-2col">
             <div className="card">
-              <GridView frame={result.marl_history[result.marl_history.length - 1]} title="🤖 MARL (MAPPO Policy)" />
+              <GridView frame={result.marl_history[result.marl_history.length - 1]} title="MARL (MAPPO Policy)" />
             </div>
 
             <div className="card">
-              <GridView frame={result.baseline_history[result.baseline_history.length - 1]} title="📋 Greedy Baseline Policy" />
+              <GridView frame={result.baseline_history[result.baseline_history.length - 1]} title="Greedy Baseline Policy" />
             </div>
           </div>
 
@@ -84,7 +84,7 @@ export const ComparePolicies: React.FC = () => {
           <div className="grid-layout-2col" style={{ marginTop: '1.5rem' }}>
             <div className="card">
               <div className="card-header">
-                <span>🏆 Head-to-Head Metric Benchmark</span>
+                <span>Head-to-Head Metric Benchmark</span>
               </div>
 
               <table className="data-table">
@@ -103,7 +103,7 @@ export const ComparePolicies: React.FC = () => {
                     <td>{result.baseline_metrics.casualties_served}</td>
                     <td>
                       <span style={{ fontWeight: 700, color: result.marl_metrics.casualties_served >= result.baseline_metrics.casualties_served ? '#10b981' : '#f59e0b' }}>
-                        {result.marl_metrics.casualties_served >= result.baseline_metrics.casualties_served ? '🏆 MARL' : 'Baseline'}
+                        {result.marl_metrics.casualties_served >= result.baseline_metrics.casualties_served ? 'MARL' : 'Baseline'}
                       </span>
                     </td>
                   </tr>
@@ -113,7 +113,7 @@ export const ComparePolicies: React.FC = () => {
                     <td>{(result.baseline_metrics.task_completion_rate * 100).toFixed(1)}%</td>
                     <td>
                       <span style={{ fontWeight: 700, color: result.marl_metrics.task_completion_rate >= result.baseline_metrics.task_completion_rate ? '#10b981' : '#f59e0b' }}>
-                        {result.marl_metrics.task_completion_rate >= result.baseline_metrics.task_completion_rate ? '🏆 MARL' : 'Baseline'}
+                        {result.marl_metrics.task_completion_rate >= result.baseline_metrics.task_completion_rate ? 'MARL' : 'Baseline'}
                       </span>
                     </td>
                   </tr>
@@ -123,7 +123,7 @@ export const ComparePolicies: React.FC = () => {
                     <td>{(result.baseline_metrics.coordination_efficiency * 100).toFixed(1)}%</td>
                     <td>
                       <span style={{ fontWeight: 700, color: result.marl_metrics.coordination_efficiency >= result.baseline_metrics.coordination_efficiency ? '#10b981' : '#f59e0b' }}>
-                        {result.marl_metrics.coordination_efficiency >= result.baseline_metrics.coordination_efficiency ? '🏆 MARL' : 'Baseline'}
+                        {result.marl_metrics.coordination_efficiency >= result.baseline_metrics.coordination_efficiency ? 'MARL' : 'Baseline'}
                       </span>
                     </td>
                   </tr>
@@ -133,7 +133,7 @@ export const ComparePolicies: React.FC = () => {
                     <td>{result.baseline_metrics.avg_response_time} steps</td>
                     <td>
                       <span style={{ fontWeight: 700, color: result.marl_metrics.avg_response_time <= result.baseline_metrics.avg_response_time ? '#10b981' : '#f59e0b' }}>
-                        {result.marl_metrics.avg_response_time <= result.baseline_metrics.avg_response_time ? '🏆 MARL' : 'Baseline'}
+                        {result.marl_metrics.avg_response_time <= result.baseline_metrics.avg_response_time ? 'MARL' : 'Baseline'}
                       </span>
                     </td>
                   </tr>
@@ -143,7 +143,7 @@ export const ComparePolicies: React.FC = () => {
 
             <div className="card">
               <div className="card-header">
-                <span>📊 Relative Percentage Performance</span>
+                <span>Relative Percentage Performance</span>
               </div>
 
               <div style={{ height: 250, width: '100%' }}>

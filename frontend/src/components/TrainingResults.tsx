@@ -163,7 +163,7 @@ export const TrainingResults: React.FC = () => {
       <div className="grid-layout-2col">
         <div className="card">
           <div className="card-header">
-            <span>📈 Training Progress</span>
+            <span>Training Progress</span>
             {runs.length > 0 && (
               <select
                 aria-label="Select run"
@@ -230,7 +230,7 @@ export const TrainingResults: React.FC = () => {
         </div>
 
         <div className="card">
-          <div className="card-header"><span>💾 Saved Model Checkpoints</span></div>
+          <div className="card-header"><span>Saved Model Checkpoints</span></div>
           <div style={{ overflowX: 'auto' }}>
             <table className="data-table">
               <thead>
@@ -271,7 +271,7 @@ export const TrainingResults: React.FC = () => {
 
           <div className="card">
             <div className="card-header">
-              <span>📋 Episode Results — {selectedRun?.run_id}</span>
+              <span>Episode Results — {selectedRun?.run_id}</span>
               <span style={{ color: '#94a3b8', fontSize: '0.9rem' }}>{casualtiesServed} casualties served across episodes</span>
             </div>
             <div style={{ overflowX: 'auto' }}>
@@ -309,7 +309,7 @@ export const TrainingResults: React.FC = () => {
       )}
 
       <div className="card">
-        <div className="card-header"><span>📊 Benchmark Evaluation Results</span></div>
+        <div className="card-header"><span>Benchmark Evaluation Results</span></div>
         {evaluationColumns.length > 0 ? (
           <div style={{ overflowX: 'auto' }}>
             <table className="data-table">
